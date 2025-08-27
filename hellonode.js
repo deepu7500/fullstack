@@ -1,0 +1,5 @@
+const data=require("fs")
+data.writeFileSync("hello.txt","this is hello file?")
+data.readFileSync("hello.txt")
+const readData=data.readFileSync("hello.txt","utf-8")
+console.log(readData)
